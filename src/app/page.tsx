@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import ProfileHeader from "@/components/ProfileHeader";
 import { links, profile } from "@/data/profile";
 
@@ -17,13 +17,7 @@ export default function Home() {
 
       <div className="relative flex w-full max-w-[420px] flex-col items-center">
         <ProfileHeader profile={profile} />
-        <ul className="mt-12 flex w-full flex-col gap-4">
-          {links.map((link) => (
-            <li key={link.id}>
-              <LinkCard link={link} />
-            </li>
-          ))}
-        </ul>
+        <LinkList links={links} />
       </div>
     </main>
   );
