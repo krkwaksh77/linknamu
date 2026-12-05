@@ -13,9 +13,9 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "홍길동(Test)",
-  bio: "홍길동(Test) · 한줄 소개를 입력하세요",
-  imageUrl: "/profile-placeholder.svg",
+  name: "하늘",
+  bio: "Claude Code Beginner, AI 개발에 관심이 많아요",
+  imageUrl: "https://placehold.co/150x150/orange/white",
 };
 
 export const links: LinkItem[] = [
